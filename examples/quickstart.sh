@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Free Drug Patent Cliffs API calls. No key needed (free tier: 10 calls a day per network address).
+# Free Drug Patent Expiration Tracker API calls. No key needed (free tier: 10 calls a day per network address).
 set -euo pipefail
 BASE="${CLIFFS_BASE:-https://cliffs.ghostreports.com}"
 

@@ -1,4 +1,4 @@
-# Drug Patent Cliffs by Ghost Reports
+# Drug Patent Expiration Tracker by Ghost Reports
 
 US drug patent and exclusivity expiry dates, Paragraph IV challenges and a computed cliff date per drug or biologic, from FDA files. Hosted JSON API and remote MCP server.
 

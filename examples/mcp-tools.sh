@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Call the Drug Patent Cliffs remote MCP server (Streamable HTTP, stateless) with curl.
+# Call the Drug Patent Expiration Tracker remote MCP server (Streamable HTTP, stateless) with curl.
 set -euo pipefail
 MCP="${CLIFFS_MCP:-https://cliffs.ghostreports.com/mcp}"
 H=(-H "Content-Type: application/json" -H "Accept: application/json, text/event-stream")
