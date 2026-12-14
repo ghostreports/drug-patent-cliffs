@@ -3,7 +3,7 @@
   "name": "com.ghostreports/drug-patent-cliffs",
   "title": "Drug Patent Expiration Tracker by Ghost Reports",
   "description": "US drug patent, exclusivity and Paragraph IV dates from FDA files, with a cliff date per drug",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://cliffs.ghostreports.com",
   "remotes": [
     {
