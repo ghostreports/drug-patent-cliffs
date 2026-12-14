@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ghostreports/drug-patent-cliffs",
+  "title": "Drug Patent Cliffs by Ghost Reports",
+  "description": "US drug patent, exclusivity and Paragraph IV dates from FDA files, with a cliff date per drug",
+  "version": "1.0.0",
+  "websiteUrl": "https://cliffs.ghostreports.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://cliffs.ghostreports.com/mcp"
+    }
+  ]
+}
