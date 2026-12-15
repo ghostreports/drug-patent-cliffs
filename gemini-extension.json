@@ -1,0 +1,10 @@
+{
+  "name": "drug-patent-cliffs",
+  "version": "1.0.0",
+  "description": "Search US drugs by FDA Orange Book and Purple Book patent and exclusivity expiry, with computed cliff dates.",
+  "mcpServers": {
+    "drug-patent-cliffs": {
+      "httpUrl": "https://cliffs.ghostreports.com/mcp"
+    }
+  }
+}
